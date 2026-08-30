@@ -1,0 +1,17 @@
+{
+  "name": "Smart Web App",
+  "short_name": "WebApp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/ca-school/feeslipgenerator/refs/heads/main/WhatsApp%20Image%202026-03-28%20at%201.02.14%20PM.jpeg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
