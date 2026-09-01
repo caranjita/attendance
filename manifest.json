@@ -1,6 +1,6 @@
 {
   "name": "Chanakya Academy, Ranjita",
-  "short_name": "WebApp",
+  "short_name": "Attendance App",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#000000",
