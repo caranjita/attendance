@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Chanakya Academy, Ranjita</title>
   
+  <!-- Favicon & App Icons -->
   <link rel="icon" type="image/jpeg" href="https://raw.githubusercontent.com/ca-school/feeslipgenerator/refs/heads/main/WhatsApp%20Image%202026-03-28%20at%201.02.14%20PM.jpeg">
   <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/ca-school/feeslipgenerator/refs/heads/main/WhatsApp%20Image%202026-03-28%20at%201.02.14%20PM.jpeg">
 
+  <!-- PWA Settings -->
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#000000">
   <meta name="mobile-web-app-capable" content="yes">
@@ -19,7 +21,6 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: sans-serif;
     }
     html, body {
       width: 100%;
@@ -37,40 +38,25 @@
       position: fixed;
       top: 0;
       left: 0;
-    }
-    /* Fallback button agar browser block kare */
-    .error-fallback {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #ffffff;
-      color: #000;
-      padding: 10px 18px;
-      border-radius: 20px;
-      font-size: 13px;
-      text-decoration: none;
-      font-weight: bold;
-      z-index: 9999;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      bottom: 0;
+      right: 0;
     }
   </style>
 </head>
 <body>
 
+  <!-- Fullscreen Iframe -->
   <iframe 
     id="app-frame"
     src="https://script.google.com/macros/s/AKfycbznK8fEhWp53vhaCisIRGfvBJUmxRYDr31A_mAa9liXOZjFYNwKm6Q0XanvNv21jMyw/exec"
     allow="camera; microphone; geolocation; fullscreen; display-capture; autoplay; clipboard-write; web-share; accelerometer; gyroscope"
-    allowfullscreen="true">
+    allowfullscreen="true"
+    webkitallowfullscreen="true"
+    mozallowfullscreen="true">
   </iframe>
 
-  <!-- Fallback open link agar account conflict ho -->
-  <a class="error-fallback" href="https://script.google.com/macros/s/AKfycbznK8fEhWp53vhaCisIRGfvBJUmxRYDr31A_mAa9liXOZjFYNwKm6Q0XanvNv21jMyw/exec" target="_blank">
-    App load nahi ho raha? Yahan Click Karein
-  </a>
-
   <script>
+    // Service Worker Register for PWA installability
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js')
         .catch((err) => console.log('SW Error:', err));
