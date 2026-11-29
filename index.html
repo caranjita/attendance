@@ -48,7 +48,7 @@
   <!-- Fullscreen Iframe -->
   <iframe 
     id="app-frame"
-    src="https://script.google.com/macros/s/AKfycbznK8fEhWp53vhaCisIRGfvBJUmxRYDr31A_mAa9liXOZjFYNwKm6Q0XanvNv21jMyw/exec"
+    src="https://script.google.com/macros/s/AKfycbzjmmqBr9wNu1VgAUVX2bDc96wMN8j4rY3OrCO7lEMQtwCjckpH8F8jCfPAwQjXwmzI/exec"
     allow="camera; microphone; geolocation; fullscreen; display-capture; autoplay; clipboard-write; web-share; accelerometer; gyroscope"
     allowfullscreen="true"
     webkitallowfullscreen="true"
@@ -59,6 +59,7 @@
     // Service Worker Register for PWA installability
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js')
+        .then((reg) => reg.update())
         .catch((err) => console.log('SW Error:', err));
     }
   </script>
